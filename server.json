@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.milkatlas/formula",
+  "title": "Milkatlas HiPP formula reference",
+  "description": "HiPP formula facts, evidence, preparation, comparisons and where to buy, with informational feeding answers.",
+  "version": "0.1.0",
+  "websiteUrl": "https://milkatlas.com/mcp/",
+  "icons": [
+    {
+      "src": "https://milkatlas.com/logo/favicon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    },
+    {
+      "src": "https://milkatlas.com/logo/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://milkatlas.com/api/mcp"
+    }
+  ]
+}
