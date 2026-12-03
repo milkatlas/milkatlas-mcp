@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.milkatlas/formula",
   "title": "Milkatlas HiPP formula reference",
-  "description": "HiPP formula facts, evidence, preparation, comparisons and where to buy, with informational feeding answers.",
+  "description": "HiPP formula facts, preparation, comparisons, sources and where to buy.",
   "version": "0.1.0",
   "websiteUrl": "https://milkatlas.com/mcp/",
   "icons": [
