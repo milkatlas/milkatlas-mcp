@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "milkatlas",
+  "version": "0.1.0",
+  "description": "Connects the agent to the Milkatlas MCP server: HiPP infant formula packs across markets, what is in them, how each label says to make them up, nutrition per 100 ml, side-by-side comparisons, reviewed guides with their sources, and where to buy. Read-only, no login. Includes a skill for answering HiPP formula questions with it.",
+  "author": {
+    "name": "Milkatlas",
+    "url": "https://milkatlas.com"
+  },
+  "homepage": "https://milkatlas.com/mcp/",
+  "repository": "https://github.com/milkatlas/milkatlas-mcp",
+  "license": "MIT",
+  "keywords": ["hipp", "infant-formula", "baby-formula", "parents", "feeding", "nutrition", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "milkatlas": { "trust": "untrusted" }
+      }
+    }
+  }
+}

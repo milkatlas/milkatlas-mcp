@@ -14,6 +14,15 @@ The server is designed for assistants helping parents discover product facts, co
 
 The endpoint supports current MCP clients and older clients that still use the 2025 initialize handshake.
 
+## Install as a plugin
+
+This repository is also an Agent Plugins package (`plugin.json`, `mcp.json`, `skills/`) and a Claude Code plugin (`.claude-plugin/`). It holds configuration only: it connects the agent to the hosted server above and adds one skill, `milkatlas-hipp-formula`, on answering HiPP formula questions with it. There is no local code and nothing to configure.
+
+- **Claude Code:** `claude plugin marketplace add milkatlas/milkatlas-mcp`, then `claude plugin install milkatlas@milkatlas`
+- **Claude Code, server only:** `claude mcp add --transport http milkatlas https://milkatlas.com/api/mcp`
+
+Every tool call is an HTTPS request to milkatlas.com, which Milkatlas runs. The server counts calls by day, tool and client name; it keeps no address and not what was asked.
+
 ## Tools
 
 - `search_products` — find products by name, line, stage, market, form, base, starch, or age

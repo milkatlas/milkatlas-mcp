@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "milkatlas": {
+      "type": "http",
+      "url": "https://milkatlas.com/api/mcp"
+    }
+  }
+}

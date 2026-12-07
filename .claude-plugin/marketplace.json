@@ -1,0 +1,22 @@
+{
+  "name": "milkatlas",
+  "owner": {
+    "name": "Milkatlas"
+  },
+  "metadata": {
+    "description": "The Milkatlas HiPP formula plugin for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "milkatlas",
+      "source": "./",
+      "description": "HiPP infant formula from Milkatlas: packs across markets, ingredients, preparation as each label gives it, nutrition per 100 ml, comparisons, reviewed guides and where to buy. Read-only MCP server and a skill for HiPP formula questions.",
+      "version": "0.1.0",
+      "homepage": "https://milkatlas.com/mcp/",
+      "repository": "https://github.com/milkatlas/milkatlas-mcp",
+      "license": "MIT",
+      "category": "health",
+      "keywords": ["hipp", "infant-formula", "baby-formula", "parents", "mcp"]
+    }
+  ]
+}

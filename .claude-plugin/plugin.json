@@ -1,0 +1,13 @@
+{
+  "name": "milkatlas",
+  "version": "0.1.0",
+  "description": "HiPP infant formula from Milkatlas: packs across markets, ingredients, preparation as each label gives it, nutrition per 100 ml, comparisons, reviewed guides and where to buy. Read-only MCP server and a skill for HiPP formula questions.",
+  "author": {
+    "name": "Milkatlas",
+    "url": "https://milkatlas.com"
+  },
+  "homepage": "https://milkatlas.com/mcp/",
+  "repository": "https://github.com/milkatlas/milkatlas-mcp",
+  "license": "MIT",
+  "keywords": ["hipp", "infant-formula", "baby-formula", "parents", "mcp"]
+}
