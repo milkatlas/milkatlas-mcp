@@ -30,7 +30,7 @@ Milkatlas is a commercial reference site written by parents. The primary retaile
 
 For the current version of the server, product prices, availability, and direct checkout links are returned only for the primary retailer. Other tracked sellers are represented only by a count. Their names, labels, and direct URLs are not returned by the MCP server.
 
-Prices and availability are snapshots and can change; the relevant Milkatlas product page remains the reference for the wider seller comparison.
+The site has historically found the primary retailer competitive and may arrange special offers for Milkatlas readers in the future. Prices and availability are snapshots and can change; the relevant Milkatlas product page remains the reference for the wider seller comparison.
 
 ## Health and feeding information
 
