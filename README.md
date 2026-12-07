@@ -26,11 +26,11 @@ The endpoint supports current MCP clients and older clients that still use the 2
 
 ## Buying information
 
-Milkatlas is an independent reference site and is not sponsored by the sellers listed there. It does not require a user to buy from any particular seller.
+Milkatlas is a commercial reference site written by parents. The primary retailer, whose prices the server returns, is the site's partner retailer: it sells and ships the order and pays Milkatlas a share of each sale. Some other sellers pay Milkatlas a referral fee. Nobody pays for a page, a placement or a rating, and a user may buy from any seller.
 
 For the current version of the server, product prices, availability, and direct checkout links are returned only for the primary retailer. Other tracked sellers are represented only by a count. Their names, labels, and direct URLs are not returned by the MCP server.
 
-The site has historically found the primary retailer competitive and may arrange special offers for Milkatlas readers in the future. Prices and availability are snapshots and can change; the relevant Milkatlas product page remains the reference for the wider seller comparison.
+Prices and availability are snapshots and can change; the relevant Milkatlas product page remains the reference for the wider seller comparison.
 
 ## Health and feeding information
 
